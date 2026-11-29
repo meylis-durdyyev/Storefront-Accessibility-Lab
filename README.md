@@ -1,5 +1,7 @@
 # Storefront Accessibility Lab
 
+[**Open the live demo**](https://meylis-durdyyev.github.io/Storefront-Accessibility-Lab/) · [![Build and publish](https://github.com/meylis-durdyyev/Storefront-Accessibility-Lab/actions/workflows/verify.yml/badge.svg)](https://github.com/meylis-durdyyev/Storefront-Accessibility-Lab/actions/workflows/verify.yml)
+
 A React and TypeScript practice storefront with an accessible checkout flow. Products and orders are fictional. The app collects no payment and sends no checkout data.
 
 ## Try the keyboard walkthrough
